@@ -1,0 +1,349 @@
+/* ===== ESTILOS GENERALES ===== */
+body{
+    background-color: #F2ACDA; /* Color de fondo de toda la página (rosa pastel) */
+}
+
+/* ===== HEADER ===== */
+header{
+    width: 100%; /* Ocupa todo el ancho */
+    height: auto; /* Altura automática según contenido */
+    background-color: white; /* Fondo blanco */
+    padding: 10px; /* Espacio interno */
+    border-radius: 12px; /* Bordes redondeados */
+    text-align: center; /* Centra el texto */
+    font-size: 20px; /* Tamaño del texto */
+}
+
+/* ===== NAV (MENÚ) ===== */
+nav {
+    background-color: #0511F2; /* Fondo azul */
+    padding: 15px; /* Espacio interno */
+    border-radius: 12px; /* Bordes redondeados */
+}
+
+/* Lista del menú */
+nav ul{
+    list-style: none; /* Quita los puntos de lista */
+    padding: 0; /* Elimina espacio interno por defecto */
+    text-align: center; /* Centra los links */
+}
+
+/* Elementos de la lista */
+nav ul li{
+    display: inline; /* Coloca los elementos en línea (horizontal) */
+    margin: 0 15px; /* Espacio entre elementos */
+    font-size: 25px; /* Tamaño del texto */
+}
+
+/* Enlaces del menú */
+nav ul li a {
+    color: #94F2E1; /* Color del texto */
+    text-decoration: none; /* Quita subrayado */
+    font-weight: bold; /* Texto en negrita */
+}
+
+/* Efecto al pasar el mouse */
+a:hover{
+    background-color: blueviolet; /* Cambia el fondo */
+}
+
+/* ===== MAIN ===== */
+main{
+    width: 100%; /* Ancho completo */
+    height: 600px; /* Altura fija (no recomendado, mejor min-height) */
+    background-color: #94F2E1; /* Fondo verde claro */
+}
+
+/* ===== SECCIONES GENERALES ===== */
+.conta{
+    width: 100%;
+    height: 600px;
+    background-color: #94F2E1;
+    padding: 1px; /* Espacio mínimo */
+}
+
+.emp{
+    width: 100%;
+    height: 400px;
+    background-color: #94F2E1;
+}
+
+.prin{
+    width: 100%;
+    height: 800px;
+    background-color: #94F2E1;    
+}
+
+/* ===== FORMULARIO ===== */
+.formulario {
+    max-width: 400px; /* Ancho máximo */
+    margin: 60px auto; /* Centrado horizontal */
+    background: #ffffff; /* Fondo blanco */
+    padding: 30px; /* Espaciado interno */
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Sombra */
+    text-align: center; /* Texto centrado */
+}
+
+.formulario h2 {
+    margin-bottom: 20px; /* Espacio abajo */
+    color: #ff4da6; /* Color del título */
+}
+
+.campo {
+    margin-bottom: 15px; /* Separación entre campos */
+    text-align: left; /* Alinea etiquetas a la izquierda */
+}
+
+.campo label {
+    display: block; /* Ocupa toda la línea */
+    margin-bottom: 5px; /* Espacio abajo */
+    font-weight: bold; /* Negrita */
+    color: #555; /* Color gris */
+}
+
+/* Inputs y textarea */
+.campo input,
+.campo textarea {
+    width: 100%; /* Ocupan todo el ancho */
+    padding: 10px; /* Espaciado interno */
+    border: 2px solid #ddd; /* Borde gris */
+    border-radius: 8px; /* Bordes redondeados */
+    outline: none; /* Quita borde azul por defecto */
+    transition: 0.3s; /* Animación suave */
+}
+
+/* Cuando el usuario escribe */
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #ff80bf; /* Cambia color del borde */
+}
+
+/* Botón */
+button {
+    width: 100%; /* Ancho completo */
+    padding: 12px; /* Espaciado */
+    background: #ff4da6; /* Color rosa */
+    color: white; /* Texto blanco */
+    border: none; /* Sin borde */
+    border-radius: 10px; /* Bordes redondeados */
+    font-size: 16px; /* Tamaño texto */
+    cursor: pointer; /* Cursor tipo botón */
+    transition: 0.3s; /* Animación */
+}
+
+/* Hover botón */
+button:hover {
+    background: #e60073; /* Color más oscuro */
+}
+
+/* ===== GALERÍA ===== */
+.galeria {
+    margin-top: 60px; /* Separación superior */
+    text-align: center; /* Centra contenido */
+}
+
+.galeria h2 {
+    color: #ff4da6;
+    margin-bottom: 20px;
+}
+
+/* Tabla */
+.galeria table {
+    margin: 0 auto; /* Centra la tabla */
+    border-collapse: collapse; /* Elimina espacios */
+}
+
+/* Celdas */
+.galeria td {
+    padding: 10px; /* Espacio entre imágenes */
+}
+
+/* Imágenes */
+.galeria img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* Recorta sin deformar */
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover imágenes */
+.galeria img:hover {
+    transform: scale(1.05); /* Zoom */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* Sombra */
+}
+
+/* ===== HISTORIA ===== */
+.historia {
+    background: #94F2E1;
+    padding: 60px 20px;
+    color: #ffffff;
+}
+
+.contenido-historia {
+    max-width: 1000px;
+    margin: auto; /* Centrado */
+    display: flex; /* Flexbox */
+    align-items: center; /* Centra vertical */
+    gap: 40px; /* Espacio entre elementos */
+    flex-wrap: wrap; /* Responsive */
+}
+
+.texto {
+    flex: 1; /* Ocupa espacio proporcional */
+}
+
+.texto h2 {
+    color: #F2ACDA;
+    margin-bottom: 20px;
+}
+
+.texto p {
+    line-height: 1.6; /* Espaciado de líneas */
+    margin-bottom: 15px;
+}
+
+.frase {
+    color: #94F2E1;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.imagen img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: 4px solid #0511F2;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagen img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(148, 242, 225, 0.4);
+}
+
+/* ===== PRODUCTOS ===== */
+.productos {
+    padding: 60px 20px;
+    background: #F2ACDA;
+    text-align: center;
+}
+
+.productos h2 {
+    color: #030A8C;
+    margin-bottom: 40px;
+}
+
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    color: #0511F2;
+    margin-bottom: 10px;
+}
+
+.producto p {
+    font-size: 14px;
+    color: #333;
+}
+
+.producto:hover {
+    transform: translateY(-10px); /* Se eleva */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(135deg, #F2ACDA, #94F2E1);
+    padding: 80px 20px;
+}
+
+.hero-contenido {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.hero-texto h1 {
+    font-size: 40px;
+    color: #030A8C;
+    margin-bottom: 20px;
+}
+
+.hero-texto p {
+    font-size: 18px;
+    color: #0D0D0D;
+    margin-bottom: 25px;
+}
+
+.btn-hero {
+    background: #0511F2;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-hero:hover {
+    background: #030A8C;
+}
+
+.hero-imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-imagen img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+.hero-imagen img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background-color: black;
+    color: #94F2E1;
+    text-align: center;
+    padding: 15px;
+}
